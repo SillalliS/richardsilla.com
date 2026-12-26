@@ -1,5 +1,5 @@
 2026-12 | Made a three-minute video about a report Claude wrote for me with one wrong number in it. | https://www.youtube.com/watch?v=C7pgHMljRhY
 2026-12 | Moved the free Upeo Prep check to the new Claude exam guide, in force since December 7. | https://prep.upeolabs.com
-2026-11 | Passed Claude Certified Associate, Foundations, after three days of prep. I scored zero on one prompting objective. | https://www.credly.com/badges/5be1f2aa-02a1-4226-bf2c-397a5a982b65/public_url
+2026-11 | Passed Claude Certified Associate, Foundations, after three days of prep. | https://www.credly.com/badges/5be1f2aa-02a1-4226-bf2c-397a5a982b65/public_url
 2026-11 | Audited a website I had built with AI, using five design checks. | https://www.youtube.com/watch?v=dNWnwD80kFE
 2026-10 | Tested whether AI can make an unboxing video for a power bank. | https://www.youtube.com/watch?v=IKpFQtxKba0
