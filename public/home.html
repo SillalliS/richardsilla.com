@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<!-- Version 1.4, December 26, 2026 -->
+<!-- Version 1.5, December 26, 2026 -->
 <title>Richard Silla Mulandi, AI product leader in Nairobi</title>
 <meta name="description" content="Product leader in Nairobi who still builds. Former Head of Product at Jumia and SafeBoda. The questions you would ask in a first interview, already answered.">
 <link rel="canonical" href="https://www.richardsilla.com/">
@@ -43,7 +43,7 @@ h1{font-size:40px;line-height:1.02;letter-spacing:-.025em;font-weight:700;text-w
 #qs li:nth-child(4){margin-top:14px}
 #more{display:none}
 .talk{background:var(--ink);color:#fff;display:flex}
-.talk a{flex:1 1 auto;padding:13px 10px;min-height:50px;text-align:center;line-height:1.3;font-size:17px;background:rgba(134,208,255,0)}
+.talk a{flex:1 1 auto;padding:13px 8px;min-height:50px;text-align:center;line-height:1.3;font-size:17px;background:rgba(134,208,255,0)}
 .talk a+a{border-left:1px solid #7a4b62}
 .talk a:focus-visible{outline-color:#fff;outline-offset:-6px}
 .bar{position:sticky;bottom:0;z-index:1}.ask .talk{display:none}
@@ -51,7 +51,7 @@ h1{font-size:40px;line-height:1.02;letter-spacing:-.025em;font-weight:700;text-w
 @media(hover:hover){#qs a:hover{background-color:#fff}main a:hover{background-color:var(--side)}.talk a:hover,.game a:hover{background-color:var(--side);color:var(--ink)}#more:hover{background-color:#fff}}
 .qa{padding:44px 20px 10px;scroll-margin-top:0}
 h2{font-size:32px;line-height:1.1;letter-spacing:-.02em;font-weight:700;text-wrap:balance;margin-bottom:16px;max-width:20ch}
-.qa p{max-width:56ch}.qa .a1{font-size:23px;line-height:1.32;font-weight:500;max-width:34ch;text-wrap:pretty}.qa p+p,.qa p+ul,.qa p+ol{margin-top:16px}
+.qa p{max-width:56ch}.qa .a1{font-size:23px;line-height:1.32;font-weight:500;max-width:34ch;text-wrap:pretty}.qa p+p,.qa p+ul,.qa p+ol,.qa .where+p{margin-top:16px}
 .thing{margin-top:28px}.thing+.thing{margin-top:52px}
 .thing img{width:100%;margin-bottom:18px;border:1px solid #a6b4c0}
 .where li{display:flex;gap:16px;padding:7px 0;line-height:1.35}
@@ -95,7 +95,7 @@ body{font-size:21px}
 .ask .talk{display:flex;position:sticky;bottom:0;margin:auto -34px 0}
 .ask nav:not(.talk){padding-bottom:18px}
 .bar{display:none}
-h1{font-size:46px}
+h1{font-size:38px;line-height:1.06}
 #qs{margin-top:18px}
 @media(pointer:fine){#qs a{padding:4.5px 10px;min-height:0;border:0;background-image:none}}
 #ans{grid-area:2/2;padding:0 6vw 90px}
@@ -118,15 +118,16 @@ h2{font-size:42px;margin-bottom:18px}.qa .a1{font-size:28px}
 </section>
 <header class="ask" id="ask">
 <h1>The first interview, already answered</h1>
-<div class="role"><label for="role">I’m hiring for</label><select id="role"><option value="pm">an AI product manager</option><option value="fde">a forward deployed role</option><option value="head">a head of product</option></select></div>
+<div class="role"><label for="role">I’m hiring for</label><select id="role" autocomplete="off"><option value="pm">an AI product manager</option><option value="fde">a forward deployed role</option><option value="head">a head of product</option></select></div>
 <nav aria-label="Questions"><ol id="qs"><li><a href="#limits">How do you decide what AI shouldn’t handle?</a></li><li><a href="#failed">Tell me about something that didn’t work.</a></li><li><a href="#worked">How did you know the bot was working?</a></li><li><a href="#again">What would you do differently?</a></li><li><a href="#build">Do you build things yourself?</a></li><li><a href="#business">What did AI support do for the business?</a></li><li><a href="#users">How do you stay close to users?</a></li><li><a href="#scale">What’s the largest product you’ve worked on?</a></li><li><a href="#clients">Have you worked closely with clients?</a></li><li><a href="#lately">What have you made lately?</a></li><li><a href="#learning">What are you studying?</a></li><li><a href="#cv">Where have you worked?</a></li><li><a href="#contact">How do I ask you something else?</a></li></ol><button id="more" type="button" hidden aria-controls="qs" aria-expanded="false">Show all the questions</button></nav>
-<nav class="talk" aria-label="Contact"><a class="mail" href="https://www.linkedin.com/in/richard-silla/" target="_blank" rel="noopener">Email me</a><a href="https://www.linkedin.com/in/richard-silla/">LinkedIn</a></nav>
+<nav class="talk" aria-label="Contact"><a class="mail" href="https://www.linkedin.com/in/richard-silla/" target="_blank" rel="noopener">Email me</a><a href="https://www.linkedin.com/in/richard-silla/">LinkedIn</a><a href="/richard-silla-mulandi-cv.pdf">CV</a></nav>
 </header>
 <main id="ans">
 <section class="qa" id="failed"><h2>Tell me about something that didn’t work.</h2>
 <p class="a1">Our voice bot at Jumia. Customers in one market hung up on it.</p>
 <p>The synthetic voice sounded mechanical and the accent was wrong, which hurt most on calls about payment.</p>
-<p>We switched the main call flows to recordings in the local dialect. It was less advanced, and customers stayed on the line.</p></section>
+<p>We switched the main call flows to recordings in the local dialect. It was less advanced, and customers stayed on the line.</p>
+<p>The other two decisions are in the <a class="case" href="/jumia-ai-support">Jumia case study</a>.</p></section>
 
 <section class="qa" id="limits"><h2>How do you decide what AI shouldn’t handle?</h2>
 <p class="a1">I ask how often the question comes up, how bad a wrong answer is, and whether we can easily check the bot.</p>
@@ -138,7 +139,8 @@ h2{font-size:42px;margin-bottom:18px}.qa .a1{font-size:28px}
 <section class="qa" id="worked"><h2>How did you know the bot was working?</h2>
 <p class="a1">Agents handled 12% fewer conversations, and customer satisfaction rose 9 points.</p>
 <p>Of the conversations the bot got, it finished 65% alone. I read that one beside satisfaction, since a customer can also just give up.</p>
-<p>We started narrow, with the few most common questions. We read live conversations, and only then added the next one. Chat came first and voice after it.</p></section>
+<p>We started narrow, with the few most common questions. We read live conversations, and only then added the next one. Chat came first and voice after it.</p>
+<p><a class="case" href="/jumia-ai-support">Read the Jumia case study</a></p></section>
 
 <section class="qa" id="again"><h2>What would you do differently?</h2>
 <p class="a1">Write a fixed set of test conversations first, and run every change against it.</p></section>
@@ -150,6 +152,7 @@ h2{font-size:42px;margin-bottom:18px}.qa .a1{font-size:28px}
 
 <section class="qa" id="business"><h2>What did your work do for the business?</h2>
 <p class="a1">At Jumia, less routine work freed agents to move into sales, cross-selling and upselling.</p>
+<p>How we did it is in the <a class="case" href="/jumia-ai-support">Jumia case study</a>.</p>
 <p>I also moved the nine markets onto one phone and call routing platform, which cut running costs by about 15%.</p>
 <p>At Eclectics I hired and led nine people and owned the department’s profit and loss. Revenue grew 8% over three years.</p>
 <p><b class="sub">What I’d measure next:</b> the money AI support saves, and what the agents it frees bring in after the cost of retraining them.</p></section>
@@ -173,24 +176,33 @@ h2{font-size:42px;margin-bottom:18px}.qa .a1{font-size:28px}
 <p>In November I passed <a href="https://www.credly.com/badges/5be1f2aa-02a1-4226-bf2c-397a5a982b65/public_url">Claude Certified Associate, Foundations</a> after three days of prep.</p></section>
 
 <section class="qa" id="cv"><h2>Where have you worked?</h2>
-<ul class="where"><li><span>2024–2026</span><div>Jumia, Head of Product. I owned AI, voice, live chat and social support across nine African markets.</div></li><li><span>2023–2024</span><div>SafeBoda, Head of Product</div></li><li><span>2021–2023</span><div>Microsoft, Senior Product Manager</div></li><li><span>2014–2021</span><div>Eclectics, Head of Microsoft Products and Data Analytics</div></li><li><span>2010–2014</span><div>Fintech International, Senior Systems Consultant</div></li></ul></section>
+<ul class="where"><li><span>2024–2026</span><div>Jumia, Head of Product. I owned AI, voice, live chat and social support across nine African markets.</div></li><li><span>2023–2024</span><div>SafeBoda, Head of Product</div></li><li><span>2021–2023</span><div>Microsoft, Senior Product Manager</div></li><li><span>2014–2021</span><div>Eclectics, Head of Microsoft Products and Data Analytics</div></li><li><span>2010–2014</span><div>Fintech International, Senior Systems Consultant</div></li></ul>
+<p><a href="/richard-silla-mulandi-cv.pdf">View my CV</a> (PDF, two pages), or <a href="/richard-silla-mulandi-cv.pdf" download>download it</a>.</p></section>
 
 <section class="qa" id="contact"><h2>How do I ask you something else?</h2>
 <p><a class="mail" href="https://www.linkedin.com/in/richard-silla/" target="_blank" rel="noopener">Send me an email</a>, or find me on <a href="https://www.linkedin.com/in/richard-silla/">LinkedIn</a>. I’m in Nairobi, three hours ahead of UTC.</p></section>
 </main></div>
-<nav class="talk bar" aria-label="Questions and contact"><a href="#ask">Questions</a><a class="mail" href="https://www.linkedin.com/in/richard-silla/" target="_blank" rel="noopener">Email me</a><a href="https://www.linkedin.com/in/richard-silla/">LinkedIn</a></nav>
+<nav class="talk bar" aria-label="Questions and contact"><a href="#ask">Questions</a><a class="mail" href="https://www.linkedin.com/in/richard-silla/" target="_blank" rel="noopener">Email me</a><a href="https://www.linkedin.com/in/richard-silla/">LinkedIn</a><a href="/richard-silla-mulandi-cv.pdf">CV</a></nav>
 <script>{
 const $=i=>document.getElementById(i),A=$('ans'),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const O={pm:'limits failed worked again build business users scale clients lately learning cv contact',fde:'clients limits build failed worked again users business scale lately learning cv contact',head:'business limits worked users scale failed again clients build lately learning cv contact'};
 function order(k){const ids=O[k].split(' ');ids.forEach(i=>A.append($(i)));
- $('qs').innerHTML=ids.map(i=>`<li><a href="#${i}">${esc($(i).querySelector('h2').textContent)}</a></li>`).join('');spy()}
+ $('qs').innerHTML=ids.map(i=>`<li><a href="#${i}">${esc($(i).querySelector('h2').textContent)}</a></li>`).join('');
+ document.querySelectorAll('.case').forEach(a=>a.href='/jumia-ai-support'+(k==='pm'?'':'?role='+R[k]));spy()}
 function spy(){let cur=null;for(const s of A.querySelectorAll('.qa'))if(s.getBoundingClientRect().top<innerHeight*.45)cur=s.id;
  for(const a of $('qs').querySelectorAll('a'))a.hash==='#'+cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')}
-// Each role has its own address, so a link can open the page in that role's order.
-const R={pm:'ai-product-manager',fde:'forward-deployed',head:'head-of-product'},role=()=>Object.keys(R).find(k=>'#'+R[k]===location.hash);
-$('role').onchange=e=>{const k=e.target.value;order(k);try{history.replaceState(null,'','#'+R[k])}catch{}if(matchMedia('(min-width:760px)').matches)scrollTo(0,0)};
-addEventListener('hashchange',()=>{const k=role();if(k){$('role').value=k;order(k);scrollTo(0,0)}});
-addEventListener('scroll',spy,{passive:true});{const k=role();if(k)$('role').value=k;order($('role').value in O?$('role').value:'pm')}
+// The role and the question sit apart in the address: /?role=head-of-product#business.
+// Links sent before version 1.5, like /#head-of-product, still open in that role.
+const R={pm:'ai-product-manager',fde:'forward-deployed',head:'head-of-product'},find=v=>Object.keys(R).find(k=>R[k]===v);
+let now;
+const show=k=>{now=k;$('role').value=k;order(k)};
+const keep=k=>{const u=new URL(location.href);u.searchParams.set('role',R[k]);u.hash='';try{history.replaceState(null,'',u)}catch{}};
+const target=()=>{const e=$(location.hash.slice(1));return e&&A.contains(e)?e:null};
+function read(){const old=find(location.hash.slice(1)),k=old||find(new URLSearchParams(location.search).get('role'))||'pm',changed=k!==now;
+ if(changed)show(k);
+ if(old){keep(k);scrollTo(0,0)}else if(changed&&target())target().scrollIntoView()}
+$('role').onchange=e=>{const k=e.target.value;show(k);keep(k);if(matchMedia('(min-width:760px)').matches)scrollTo(0,0)};
+addEventListener('popstate',read);addEventListener('hashchange',read);addEventListener('scroll',spy,{passive:true});read();
 // On phones the list starts with three questions.
 $('ask').classList.add('few');$('more').hidden=false;
 $('more').onclick=()=>{const few=$('ask').classList.toggle('few'),b=$('more');b.setAttribute('aria-expanded',String(!few));b.textContent=few?'Show all the questions':'Show only three questions';if(!few)$('qs').querySelector('li:nth-child(4) a').focus({preventScroll:true})};
@@ -216,7 +228,8 @@ addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||/INPUT|TEXTARE
 game();
 const MO='January February March April May June July August September October November December'.split(' '),day=d=>{const[y,m,n]=d.split('-');return`${MO[m-1]} ${n?+n+', ':''}${y}`},key=d=>d.length<8?d+'-00':d;
 fetch('log.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const L=t.split('\n').map(x=>x.split('|').map(y=>y.trim())).filter(x=>/^\d{4}-(0[1-9]|1[0-2])(-\d\d)?$/.test(x[0])&&x[1]);if(!L.length)throw 0;L.sort((a,b)=>key(a[0])<key(b[0])?1:key(a[0])>key(b[0])?-1:0);
- $('late').innerHTML=L.slice(0,5).map(([d,t,u])=>`<li><b>${day(d)}</b>${esc(t)} ${/^https:\/\//.test(u||'')?`<a href="${esc(u)}">See it</a>`:''}</li>`).join('')}).catch(()=>{$('late').innerHTML='<li>The list didn’t load. Try again in a moment.</li>'});
+ const q=target(),top=q&&Math.abs(q.getBoundingClientRect().top)<4;
+ $('late').innerHTML=L.slice(0,5).map(([d,t,u])=>`<li><b>${day(d)}</b>${esc(t)} ${/^https:\/\//.test(u||'')?`<a href="${esc(u)}">See it</a>`:''}</li>`).join('');if(top)q.scrollIntoView()}).catch(()=>{$('late').innerHTML='<li>The list didn’t load. Try again in a moment.</li>'});
 }</script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments)}</script>
 <script defer src="/_vercel/insights/script.js"></script>

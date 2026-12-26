@@ -2,10 +2,14 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   // The homepage is one static file: public/home.html.
-  // Its "What have you made lately?" list is read from public/log.txt.
+  // The Jumia case study is another: public/jumia-ai-support.html.
+  // The homepage's "What have you made lately?" list is read from public/log.txt.
   async rewrites() {
     return {
-      beforeFiles: [{ source: "/", destination: "/home.html" }],
+      beforeFiles: [
+        { source: "/", destination: "/home.html" },
+        { source: "/jumia-ai-support", destination: "/jumia-ai-support.html" },
+      ],
       afterFiles: [],
       fallback: [],
     };
