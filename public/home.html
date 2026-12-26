@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
+<!-- Version 1.1, December 26, 2026 -->
 <title>Richard Silla Mulandi, AI product manager</title>
 <meta name="description" content="Product manager in Nairobi who puts AI into customer support. The questions you would ask in a first interview, already answered, with a small game on what AI should handle.">
 <link rel="canonical" href="https://www.richardsilla.com/">
@@ -17,7 +18,11 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#fff;color:var(--ink);font:19px/1.5 Radio,"Trebuchet MS",Arial,sans-serif;overflow-x:clip}
 h1,h2,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
-a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+/* The only movement on the page is this colour fade. */
+a,.game button{transition:background-color .2s ease,border-color .2s ease}
+@media(prefers-reduced-motion:reduce){a,.game button{transition:none}}
+main a{background:rgba(255,180,208,0) content-box}
 img{display:block;max-width:100%;height:auto}
 button,select{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
@@ -27,31 +32,33 @@ button,select{font:inherit;color:inherit;cursor:pointer}
 .me b{display:block}
 h1{font-size:40px;line-height:1.02;letter-spacing:-.025em;font-weight:700;text-wrap:balance;margin-bottom:22px}
 .role label{display:block;margin-bottom:4px}
-.role select{width:100%;appearance:none;-webkit-appearance:none;border:0;border-bottom:3px solid var(--ink);border-radius:0;padding:4px 34px 6px 0;font-weight:700;font-size:23px;line-height:1.3;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13'%3E%3Cpath d='M2 2l9 9 9-9' fill='none' stroke='%233a0b22' stroke-width='3'/%3E%3C/svg%3E") right 2px center/22px 13px no-repeat}
+.role select{width:100%;min-height:48px;appearance:none;-webkit-appearance:none;border:0;border-bottom:3px solid var(--ink);border-radius:0;padding:4px 34px 6px 0;font-weight:700;font-size:23px;line-height:1.3;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13'%3E%3Cpath d='M2 2l9 9 9-9' fill='none' stroke='%233a0b22' stroke-width='3'/%3E%3C/svg%3E") right 2px center/22px 13px no-repeat}
 .role option{background:#fff;font-size:17px}
 #qs{margin-top:22px}
-#qs a{display:block;text-decoration:none;padding:8px 0;line-height:1.3}
+#qs a{display:block;text-decoration:none;padding:9px 40px 9px 10px;margin:0 -10px;min-height:44px;line-height:1.3;background:rgba(255,255,255,0) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 16'%3E%3Cpath d='M7 1v13M1.5 8.5 7 14l5.5-5.5' fill='none' stroke='%233a0b22' stroke-width='2'/%3E%3C/svg%3E") right 12px center/12px 14px no-repeat;border-top:1px solid #c97396}
 #qs li:nth-child(-n+3) a{font-weight:700}
 #qs li:nth-child(4){margin-top:14px}
-#qs a:hover,#qs a[aria-current]{text-decoration:underline;text-decoration-thickness:3px}
+#qs a[aria-current]{text-decoration:underline;text-decoration-thickness:3px}
+@media(hover:hover){#qs a:hover{background-color:#fff}main a:hover{background-color:var(--pink)}#up:hover{background:var(--ink)}}
 .qa{padding:44px 20px 10px;scroll-margin-top:0}
 h2{font-size:32px;line-height:1.1;letter-spacing:-.02em;font-weight:700;text-wrap:balance;margin-bottom:16px;max-width:20ch}
 .qa p{max-width:56ch}.qa .a1{font-size:23px;line-height:1.32;font-weight:500;max-width:34ch;text-wrap:pretty}.qa p+p,.qa p+ul,.qa p+ol{margin-top:16px}
-.thing{margin-top:24px}
-.thing img{width:100%;margin-bottom:14px;border:1px solid #e6cbd7}
+.thing{margin-top:28px}.thing+.thing{margin-top:52px}
+.thing img{width:100%;margin-bottom:18px;border:1px solid #c9a3b4}
 .where li{display:flex;gap:16px;padding:7px 0;line-height:1.35}
 .where span{flex:0 0 108px}
 #late li+li{margin-top:16px}#late b{display:block}
 .game{background:var(--ink);color:#fff;margin:24px 0 22px;padding:22px 20px 20px;min-height:430px;display:flex;flex-direction:column;font-size:17px}
-.game :focus-visible{outline-color:#fff}
+.game :focus-visible{outline-color:#fff;outline-offset:4px}.game:empty{display:none}
 .game .say{font-size:27px;line-height:1.22;font-weight:600;letter-spacing:-.01em;margin:8px 0 26px;max-width:24ch}
 .game .got{font-size:22px;line-height:1.3;font-weight:600;margin:6px 0 12px;max-width:none}
 .game .foot{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .game .foot.two{flex:1;align-items:stretch;margin-top:0}
-.game .pick,.game .go{background:var(--pink);color:var(--ink);border:0;border-radius:0;font-weight:700}
+.game .pick,.game .go{background:var(--pink);color:var(--ink);border:3px solid #fff;border-radius:0;font-weight:700}
 .game .pick{flex:1 1 0;font-size:27px;line-height:1.1;min-height:96px;padding:10px 14px;text-align:left}
 .game .pick small{display:block;font-size:15px;font-weight:400;margin-top:6px}
-.game .pick:hover,.game .go:hover{background:#fff}
+@media(hover:hover){.game .pick:hover,.game .go:hover{background:#fff;border-color:var(--pink)}}
+.game .pick:active,.game .go:active{background:#fff;border-color:var(--pink)}
 .game .go{min-height:48px;padding:8px 20px}
 .game .plain{background:none;border:0;padding:0 4px;min-height:48px;text-decoration:underline;text-underline-offset:4px}
 .game ul{margin:0 0 14px}
@@ -60,20 +67,23 @@ h2{font-size:32px;line-height:1.1;letter-spacing:-.02em;font-weight:700;text-wra
 .game p+p{margin-top:0}
 .fine{font-size:16px}
 @media(hover:none){.game .pick small{display:none}}
-#up{position:sticky;bottom:0;display:block;background:var(--ink);color:#fff;text-align:center;padding:13px;margin-top:40px}
+#up:focus-visible{outline-color:#fff;outline-offset:-7px}
+#up{position:sticky;bottom:0;display:block;background:var(--ink);color:#fff;text-align:center;padding:13px;margin-top:40px;min-height:48px}
+@media(max-width:759px),(pointer:coarse){main p a,#late a{padding:12px 0}html{scroll-padding-bottom:64px}}
 @media(min-width:760px){
 body{font-size:21px}
 .both{display:grid;grid-template-columns:minmax(300px,37%) minmax(0,1fr);align-items:start}
 .ask{position:sticky;top:0;min-height:100vh;max-height:100vh;overflow:auto;padding:30px 34px 24px;font-size:17px}
 .me{margin-bottom:28px}
 h1{font-size:46px}
-#qs{margin-top:18px}#qs a{padding:4.5px 0}
+#qs{margin-top:18px}
+@media(pointer:fine){#qs a{padding:4.5px 10px;min-height:0;border:0;background-image:none}}
 #ans{padding:0 6vw 90px}
 .qa{padding:72px 0 0}
 h2{font-size:42px;margin-bottom:18px}.qa .a1{font-size:28px}
 .game{width:min(100%,640px);padding:28px 30px 28px;min-height:430px}.game .say{font-size:34px}
-.thing{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 30px;align-items:start;margin-top:32px;font-size:19px}
-.thing img{margin:0}
+.thing{margin-top:36px}.thing+.thing{margin-top:76px}
+.thing img{margin-bottom:24px;max-width:1080px}
 #up{display:none}
 }
 @media print{.role,#qs,#up{display:none}.both{display:block}.ask{position:static;min-height:0}}
@@ -83,7 +93,7 @@ h2{font-size:42px;margin-bottom:18px}.qa .a1{font-size:28px}
 <div class="me"><img src="img/silla.jpg" alt="Silla, smiling, in glasses and a checked jacket" width="56" height="56"><div><b>Richard Silla Mulandi</b>AI product manager, Nairobi</div></div>
 <h1>The first interview, already answered</h1>
 <div class="role"><label for="role">I’m hiring for</label><select id="role"><option value="pm">an AI product manager</option><option value="fde">a forward deployed role</option><option value="head">a head of product</option></select></div>
-<nav aria-label="Questions"><ol id="qs"></ol></nav>
+<nav aria-label="Questions"><ol id="qs"><li><a href="#limits">How do you decide what AI shouldn’t handle?</a></li><li><a href="#failed">Tell me about something that didn’t work.</a></li><li><a href="#worked">How did you know the bot was working?</a></li><li><a href="#again">What would you do differently?</a></li><li><a href="#build">Do you build things yourself?</a></li><li><a href="#business">What did AI support do for the business?</a></li><li><a href="#users">How do you stay close to users?</a></li><li><a href="#scale">What’s the largest product you’ve worked on?</a></li><li><a href="#clients">Have you worked closely with clients?</a></li><li><a href="#lately">What have you made lately?</a></li><li><a href="#learning">What are you studying?</a></li><li><a href="#cv">Where have you worked?</a></li><li><a href="#contact">How do I ask you something else?</a></li></ol></nav>
 </header>
 <main id="ans">
 <section class="qa" id="failed"><h2>Tell me about something that didn’t work.</h2>
@@ -108,8 +118,8 @@ h2{font-size:42px;margin-bottom:18px}.qa .a1{font-size:28px}
 
 <section class="qa" id="build"><h2>Do you build things yourself?</h2>
 <p class="a1">Yes, every day, with Claude Code and AI agents. You can open both of these.</p>
-<div class="thing"><img src="img/prep.jpg" alt="Upeo Prep home page with a sample exam question" width="900" height="594" loading="lazy"><div><p><a href="https://prep.upeolabs.com"><b>Upeo Prep</b></a> is a set of practice exams for Anthropic’s Claude certifications. Twenty questions are free.</p><p>I test the questions with AI that sees only the answer options. In one round it got 7 or 8 out of 15, when guessing gets about 4. Five questions were giving themselves away.</p></div></div>
-<div class="thing"><img src="img/beimoto.jpg" alt="BeiMoto home page with its price checker" width="900" height="594" loading="lazy"><div><p><a href="https://beimoto.com"><b>BeiMoto</b></a> tells shoppers in Kenya what a product usually sells for, so they can tell whether a deal is a deal. It sells some of what it recommends, and says so on the page.</p></div></div></section>
+<div class="thing"><picture><source media="(max-width:759px)" srcset="img/prep-question-phone.webp" width="900" height="1247"><img src="img/prep-question.webp" alt="A practice question in Upeo Prep, answered: the right choice has a tick and the wrong one a cross" width="2000" height="1409" loading="lazy"></picture><div><p><a href="https://prep.upeolabs.com"><b>Upeo Prep</b></a> is a set of practice exams for Anthropic’s Claude certifications. Twenty questions are free.</p><p>I test the questions with AI that sees only the answer options. In one round it got 7 or 8 out of 15, when guessing gets about 4. Five questions were giving themselves away.</p></div></div>
+<div class="thing"><picture><source media="(max-width:759px)" srcset="img/beimoto-check-phone.webp" width="1060" height="1095"><img src="img/beimoto-check.webp" alt="BeiMoto’s price check: a search for a Haier fridge lists three models with their usual prices" width="2000" height="1298" loading="lazy"></picture><div><p><a href="https://beimoto.com"><b>BeiMoto</b></a> tells shoppers in Kenya what a product usually sells for, so they can tell whether a deal is a deal. It sells some of what it recommends, and says so on the page.</p></div></div></section>
 
 <section class="qa" id="business"><h2>What did AI support do for the business?</h2>
 <p class="a1">Less routine work freed agents to move into sales, cross-selling and upselling.</p>
@@ -170,7 +180,7 @@ $('game').onclick=e=>{const b=e.target.closest('[data-g]');if(b)act(b.dataset.g)
 addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;const k=e.key.toLowerCase();if(k==='b'||k==='p'){const r=$('game').getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)act(k)}});
 game();
 const MO='January February March April May June July August September October November December'.split(' '),day=d=>{const[y,m,n]=d.split('-');return`${MO[m-1]} ${n?+n+', ':''}${y}`},key=d=>d.length<8?d+'-00':d;
-fetch('log.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const L=t.split('\n').map(x=>x.split('|').map(y=>y.trim())).filter(x=>/^\d{4}-(0[1-9]|1[0-2])(-\d\d)?$/.test(x[0])&&x[1]);L.sort((a,b)=>key(a[0])<key(b[0])?1:key(a[0])>key(b[0])?-1:0);
+fetch('log.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const L=t.split('\n').map(x=>x.split('|').map(y=>y.trim())).filter(x=>/^\d{4}-(0[1-9]|1[0-2])(-\d\d)?$/.test(x[0])&&x[1]);if(!L.length)throw 0;L.sort((a,b)=>key(a[0])<key(b[0])?1:key(a[0])>key(b[0])?-1:0);
  $('late').innerHTML=L.slice(0,5).map(([d,t,u])=>`<li><b>${day(d)}</b>${esc(t)} ${/^https:\/\//.test(u||'')?`<a href="${esc(u)}">See it</a>`:''}</li>`).join('')}).catch(()=>{$('late').innerHTML='<li>The list didn’t load. Try again in a moment.</li>'});
 }</script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments)}</script>
