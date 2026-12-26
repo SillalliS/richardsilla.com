@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<!-- Version 1.2, December 26, 2026 -->
+<!-- Version 1.3, December 26, 2026 -->
 <title>Richard Silla Mulandi, AI product manager</title>
 <meta name="description" content="Product manager in Nairobi who puts AI into customer support. The questions you would ask in a first interview, already answered, with a small game on what AI should handle.">
 <link rel="canonical" href="https://www.richardsilla.com/">
@@ -149,7 +149,7 @@ h2{font-size:42px;margin-bottom:18px}.qa .a1{font-size:28px}
 <ul class="where"><li><span>2024–2026</span><div>Jumia, Head of Product. I owned AI, voice, live chat and social support across nine African markets.</div></li><li><span>2023–2024</span><div>SafeBoda, Head of Product</div></li><li><span>2021–2023</span><div>Microsoft, Senior Product Manager</div></li><li><span>2014–2021</span><div>Eclectics, Head of Microsoft Products and Data Analytics</div></li><li><span>2010–2014</span><div>Fintech International, Senior Systems Consultant</div></li></ul></section>
 
 <section class="qa" id="contact"><h2>How do I ask you something else?</h2>
-<p><a href="mailto:silla@upeolabs.com?subject=A%20question%20for%20Silla">silla@upeolabs.com</a>, or on <a href="https://www.linkedin.com/in/richard-silla/">LinkedIn</a>. I’m in Nairobi, three hours ahead of UTC.</p></section>
+<p><a id="mail" href="https://www.linkedin.com/in/richard-silla/" target="_blank" rel="noopener">Send me an email</a>, or find me on <a href="https://www.linkedin.com/in/richard-silla/">LinkedIn</a>. I’m in Nairobi, three hours ahead of UTC.</p></section>
 <a id="up" href="#top">All the questions</a>
 </main></div>
 <script>{
@@ -184,6 +184,7 @@ const MO='January February March April May June July August September October No
 fetch('log.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const L=t.split('\n').map(x=>x.split('|').map(y=>y.trim())).filter(x=>/^\d{4}-(0[1-9]|1[0-2])(-\d\d)?$/.test(x[0])&&x[1]);if(!L.length)throw 0;L.sort((a,b)=>key(a[0])<key(b[0])?1:key(a[0])>key(b[0])?-1:0);
  $('late').innerHTML=L.slice(0,5).map(([d,t,u])=>`<li><b>${day(d)}</b>${esc(t)} ${/^https:\/\//.test(u||'')?`<a href="${esc(u)}">See it</a>`:''}</li>`).join('')}).catch(()=>{$('late').innerHTML='<li>The list didn’t load. Try again in a moment.</li>'});
 }</script>
+<script>document.getElementById('mail').href='mailto:'+['silla','upeolabs.com'].join('@')+'?subject=A%20question%20for%20Silla'</script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments)}</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
