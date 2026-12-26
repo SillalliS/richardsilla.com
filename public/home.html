@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<!-- Version 1.3.1, December 26, 2026 -->
-<title>Richard Silla Mulandi, AI product manager</title>
-<meta name="description" content="Product manager in Nairobi who puts AI into customer support. The questions you would ask in a first interview, already answered, with a small game on what AI should handle.">
+<!-- Version 1.4, December 26, 2026 -->
+<title>Richard Silla Mulandi, AI product leader in Nairobi</title>
+<meta name="description" content="Product leader in Nairobi who still builds. Former Head of Product at Jumia and SafeBoda. The questions you would ask in a first interview, already answered.">
 <link rel="canonical" href="https://www.richardsilla.com/">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.richardsilla.com/">
-<meta property="og:title" content="Richard Silla Mulandi, AI product manager">
-<meta property="og:description" content="The first interview, already answered.">
+<meta property="og:title" content="Richard Silla Mulandi, AI product leader in Nairobi">
+<meta property="og:description" content="A product leader who still builds. The first interview, already answered.">
 <meta property="og:image" content="https://www.richardsilla.com/img/silla.jpg">
 <meta name="twitter:card" content="summary">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Richard Silla Mulandi","alternateName":"Silla Mulandi","url":"https://www.richardsilla.com/","image":"https://www.richardsilla.com/img/silla.jpg","jobTitle":"AI product leader","address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"},"knowsAbout":["AI product management","Conversational AI","Customer support automation"],"sameAs":["https://www.linkedin.com/in/richard-silla/"]}</script>
 <style>
 @font-face{font-family:Radio;src:url(fonts/radio.woff2) format("woff2");font-weight:400 700;font-display:swap}
 :root{color-scheme:light;--ink:#3a0b22;--side:#86d0ff}
@@ -20,17 +21,18 @@ body{margin:0;background:#fff;color:var(--ink);font:19px/1.5 Radio,"Trebuchet MS
 h1,h2,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
 a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 /* The only movement on the page is this colour fade. */
-a,.game button{transition:background-color .2s ease,border-color .2s ease}
-@media(prefers-reduced-motion:reduce){a,.game button{transition:none}}
+a,.game button,#more{transition:background-color .2s ease,border-color .2s ease}
+@media(prefers-reduced-motion:reduce){a,.game button,#more{transition:none}}
 main a{background:rgba(134,208,255,0) content-box}
-main p a:focus-visible,#late a:focus-visible{outline:0;background-color:var(--ink);color:#fff;transition:none}
+main .qa>p a:focus-visible,.thing p a:focus-visible,#late a:focus-visible{outline:0;background-color:var(--ink);color:#fff;transition:none}
 img{display:block;max-width:100%;height:auto}
 button,select{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.ask{background:var(--side);padding:22px 20px 30px}
-.me{display:flex;gap:12px;align-items:center;line-height:1.3;margin-bottom:26px}
-.me img{width:56px;height:56px;border-radius:50%}
-.me b{display:block}
+.ask{background:var(--side);padding:22px 20px 30px;scroll-margin-top:0}
+.intro{background:var(--side);padding:22px 20px 14px;display:grid;grid-template-columns:clamp(112px,34vw,150px) minmax(0,1fr);gap:18px 16px;align-items:center}
+.intro img{width:100%;height:auto;border-radius:50%}
+.intro .lead{font-size:27px;line-height:1.1;letter-spacing:-.02em;font-weight:700;text-wrap:balance;margin-top:4px}
+.intro img{grid-area:1/1}.intro .hi{grid-area:1/2}.intro .more{grid-area:2/1/3/3}.intro .more p{max-width:56ch}.intro .more p+p{margin-top:12px}
 h1{font-size:40px;line-height:1.02;letter-spacing:-.025em;font-weight:700;text-wrap:balance;margin-bottom:22px}
 .role label{display:block;margin-bottom:4px}
 .role select{width:100%;min-height:48px;appearance:none;-webkit-appearance:none;border:0;border-bottom:3px solid var(--ink);border-radius:0;padding:4px 34px 6px 0;font-weight:700;font-size:23px;line-height:1.3;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 13'%3E%3Cpath d='M2 2l9 9 9-9' fill='none' stroke='%233a0b22' stroke-width='3'/%3E%3C/svg%3E") right 2px center/22px 13px no-repeat}
@@ -39,8 +41,14 @@ h1{font-size:40px;line-height:1.02;letter-spacing:-.025em;font-weight:700;text-w
 #qs a{display:block;text-decoration:none;padding:9px 40px 9px 10px;margin:0 -10px;min-height:44px;line-height:1.3;background:rgba(255,255,255,0) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 16'%3E%3Cpath d='M7 1v13M1.5 8.5 7 14l5.5-5.5' fill='none' stroke='%233a0b22' stroke-width='2'/%3E%3C/svg%3E") right 12px center/12px 14px no-repeat;border-top:1px solid #5d85a4}
 #qs li:nth-child(-n+3) a{font-weight:700}
 #qs li:nth-child(4){margin-top:14px}
+#more{display:none}
+.talk{background:var(--ink);color:#fff;display:flex}
+.talk a{flex:1 1 auto;padding:13px 10px;min-height:50px;text-align:center;line-height:1.3;font-size:17px;background:rgba(134,208,255,0)}
+.talk a+a{border-left:1px solid #7a4b62}
+.talk a:focus-visible{outline-color:#fff;outline-offset:-6px}
+.bar{position:sticky;bottom:0;z-index:1}.ask .talk{display:none}
 #qs a[aria-current]{text-decoration:underline;text-decoration-thickness:3px}
-@media(hover:hover){#qs a:hover{background-color:#fff}main a:hover{background-color:var(--side)}#up:hover{background:var(--ink)}}
+@media(hover:hover){#qs a:hover{background-color:#fff}main a:hover{background-color:var(--side)}.talk a:hover,.game a:hover{background-color:var(--side);color:var(--ink)}#more:hover{background-color:#fff}}
 .qa{padding:44px 20px 10px;scroll-margin-top:0}
 h2{font-size:32px;line-height:1.1;letter-spacing:-.02em;font-weight:700;text-wrap:balance;margin-bottom:16px;max-width:20ch}
 .qa p{max-width:56ch}.qa .a1{font-size:23px;line-height:1.32;font-weight:500;max-width:34ch;text-wrap:pretty}.qa p+p,.qa p+ul,.qa p+ol{margin-top:16px}
@@ -66,35 +74,53 @@ h2{font-size:32px;line-height:1.1;letter-spacing:-.02em;font-weight:700;text-wra
 .game li{display:flex;gap:16px;justify-content:space-between;padding:6px 0;line-height:1.3;border-top:1px solid #7a4b62}
 .game li b{flex:0 1 46%;text-align:right;font-weight:600}
 .game p+p{margin-top:0}
+.game .foot a{display:inline-block;padding:11px 4px;min-height:48px}
+.sub{font-weight:700}
 .fine{font-size:16px}
 @media(hover:none){.game .pick small{display:none}}
-#up:focus-visible{outline-color:#fff;outline-offset:-7px}
-#up{position:sticky;bottom:0;display:block;background:var(--ink);color:#fff;text-align:center;padding:13px;margin-top:40px;min-height:48px}
+@media(max-width:759px){
+#ans{padding-bottom:44px}
+.few #qs li:nth-child(n+4){display:none}
+#more:not([hidden]){display:block;width:100%;min-height:48px;margin-top:14px;padding:8px 10px;text-align:left;font-weight:700;border:3px solid var(--ink);border-radius:0;background:rgba(255,255,255,0)}}
 @media(max-width:759px),(pointer:coarse){main p a,#late a{padding:12px 0}html{scroll-padding-bottom:64px}}
 @media(min-width:760px){
 body{font-size:21px}
-.both{display:grid;grid-template-columns:minmax(300px,37%) minmax(0,1fr);align-items:start}
-.ask{position:sticky;top:0;min-height:100vh;max-height:100vh;overflow:auto;padding:30px 34px 24px;font-size:17px}
-.me{margin-bottom:28px}
+.both{display:grid;grid-template-columns:minmax(300px,37%) minmax(0,1fr);grid-template-rows:auto 1fr;align-items:start}
+.intro{grid-area:1/2;background:none;padding:56px 6vw 0;grid-template-columns:minmax(0,1fr) clamp(150px,17vw,248px);grid-template-rows:auto 1fr;gap:20px 40px;align-items:start}
+.intro img{grid-area:1/2}.intro .hi{grid-area:1/1}
+@media(min-width:1100px){.intro img{grid-area:1/2/3/3}.intro .more{grid-area:2/1/3/2}}
+.intro .lead{font-size:42px;margin-top:6px}
+.ask{grid-area:1/1/3/2;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;padding:30px 34px 0;font-size:17px}
+.ask{scroll-padding-bottom:64px}.ask>*{flex:none}
+.ask .talk{display:flex;position:sticky;bottom:0;margin:auto -34px 0}
+.ask nav:not(.talk){padding-bottom:18px}
+.bar{display:none}
 h1{font-size:46px}
 #qs{margin-top:18px}
 @media(pointer:fine){#qs a{padding:4.5px 10px;min-height:0;border:0;background-image:none}}
-#ans{padding:0 6vw 90px}
+#ans{grid-area:2/2;padding:0 6vw 90px}
 .qa{padding:72px 0 0}
 h2{font-size:42px;margin-bottom:18px}.qa .a1{font-size:28px}
 .game{width:min(100%,640px);padding:28px 30px 28px;min-height:430px}.game .say{font-size:34px}
 .thing{margin-top:36px}.thing+.thing{margin-top:76px}
 .thing img{margin-bottom:24px;max-width:1080px}
-#up{display:none}
 }
-@media print{.role,#qs,#up{display:none}.both{display:block}.ask{position:static;min-height:0}}
+@media print{.role,#qs,#more,.talk,.bar,.ask .talk{display:none}.both,.intro{display:block}.ask{position:static;height:auto}}
 </style></head><body id="top">
 <div class="both">
-<header class="ask">
-<div class="me"><img src="img/silla.jpg" alt="Silla, smiling, in glasses and a checked jacket" width="56" height="56"><div><b>Richard Silla Mulandi</b>AI product manager, Nairobi</div></div>
+<section class="intro" aria-label="Introduction">
+<img src="img/silla.jpg" alt="Silla, smiling, in glasses and a checked jacket" width="560" height="560">
+<div class="hi"><p>Richard Silla Mulandi, Nairobi</p>
+<p class="lead">I’m a product leader who still builds.</p></div>
+<div class="more"><p>I was Head of Product at Jumia and SafeBoda, and a senior product manager at Microsoft before that. Now I build and test AI products.</p>
+<p>With AI support at Jumia, agents handled 12% fewer conversations and customer satisfaction rose 9 points.</p>
+<p>I’m open to AI product manager, forward deployed product and head of product roles.</p></div>
+</section>
+<header class="ask" id="ask">
 <h1>The first interview, already answered</h1>
 <div class="role"><label for="role">I’m hiring for</label><select id="role"><option value="pm">an AI product manager</option><option value="fde">a forward deployed role</option><option value="head">a head of product</option></select></div>
-<nav aria-label="Questions"><ol id="qs"><li><a href="#limits">How do you decide what AI shouldn’t handle?</a></li><li><a href="#failed">Tell me about something that didn’t work.</a></li><li><a href="#worked">How did you know the bot was working?</a></li><li><a href="#again">What would you do differently?</a></li><li><a href="#build">Do you build things yourself?</a></li><li><a href="#business">What did AI support do for the business?</a></li><li><a href="#users">How do you stay close to users?</a></li><li><a href="#scale">What’s the largest product you’ve worked on?</a></li><li><a href="#clients">Have you worked closely with clients?</a></li><li><a href="#lately">What have you made lately?</a></li><li><a href="#learning">What are you studying?</a></li><li><a href="#cv">Where have you worked?</a></li><li><a href="#contact">How do I ask you something else?</a></li></ol></nav>
+<nav aria-label="Questions"><ol id="qs"><li><a href="#limits">How do you decide what AI shouldn’t handle?</a></li><li><a href="#failed">Tell me about something that didn’t work.</a></li><li><a href="#worked">How did you know the bot was working?</a></li><li><a href="#again">What would you do differently?</a></li><li><a href="#build">Do you build things yourself?</a></li><li><a href="#business">What did AI support do for the business?</a></li><li><a href="#users">How do you stay close to users?</a></li><li><a href="#scale">What’s the largest product you’ve worked on?</a></li><li><a href="#clients">Have you worked closely with clients?</a></li><li><a href="#lately">What have you made lately?</a></li><li><a href="#learning">What are you studying?</a></li><li><a href="#cv">Where have you worked?</a></li><li><a href="#contact">How do I ask you something else?</a></li></ol><button id="more" type="button" hidden aria-controls="qs" aria-expanded="false">Show all the questions</button></nav>
+<nav class="talk" aria-label="Contact"><a class="mail" href="https://www.linkedin.com/in/richard-silla/" target="_blank" rel="noopener">Email me</a><a href="https://www.linkedin.com/in/richard-silla/">LinkedIn</a></nav>
 </header>
 <main id="ans">
 <section class="qa" id="failed"><h2>Tell me about something that didn’t work.</h2>
@@ -122,10 +148,11 @@ h2{font-size:42px;margin-bottom:18px}.qa .a1{font-size:28px}
 <div class="thing"><picture><source media="(max-width:759px)" srcset="img/prep-question-phone.webp" width="900" height="1247"><img src="img/prep-question.webp" alt="A practice question in Upeo Prep, answered: the right choice has a tick and the wrong one a cross" width="2000" height="1409" loading="lazy"></picture><div><p><a href="https://prep.upeolabs.com"><b>Upeo Prep</b></a> is a set of practice exams for Anthropic’s Claude certifications. Twenty questions are free.</p><p>I test the questions with AI that sees only the answer options. In one round it got 7 or 8 out of 15, when guessing gets about 4. Five questions were giving themselves away.</p></div></div>
 <div class="thing"><picture><source media="(max-width:759px)" srcset="img/beimoto-check-phone.webp" width="1060" height="1095"><img src="img/beimoto-check.webp" alt="BeiMoto’s price check: a search for a Haier fridge lists three models with their usual prices" width="2000" height="1298" loading="lazy"></picture><div><p><a href="https://beimoto.com"><b>BeiMoto</b></a> tells shoppers in Kenya what a product usually sells for, so they can tell whether a deal is a deal. It sells some of what it recommends, and says so on the page.</p></div></div></section>
 
-<section class="qa" id="business"><h2>What did AI support do for the business?</h2>
-<p class="a1">Less routine work freed agents to move into sales, cross-selling and upselling.</p>
-<p>AI takes the routine questions, and experienced agents take the calls where judgment matters. Then I’d count both sides: the money saved, and what those agents bring in after the cost of retraining them.</p>
-<p>I also moved the nine markets onto one phone and call routing platform, which cut running costs by about 15%.</p></section>
+<section class="qa" id="business"><h2>What did your work do for the business?</h2>
+<p class="a1">At Jumia, less routine work freed agents to move into sales, cross-selling and upselling.</p>
+<p>I also moved the nine markets onto one phone and call routing platform, which cut running costs by about 15%.</p>
+<p>At Eclectics I hired and led nine people and owned the department’s profit and loss. Revenue grew 8% over three years.</p>
+<p><b class="sub">What I’d measure next:</b> the money AI support saves, and what the agents it frees bring in after the cost of retraining them.</p></section>
 
 <section class="qa" id="clients"><h2>Have you worked closely with clients?</h2>
 <p class="a1">For seven years, with banks and public bodies in Kenya and Rwanda.</p>
@@ -149,18 +176,25 @@ h2{font-size:42px;margin-bottom:18px}.qa .a1{font-size:28px}
 <ul class="where"><li><span>2024–2026</span><div>Jumia, Head of Product. I owned AI, voice, live chat and social support across nine African markets.</div></li><li><span>2023–2024</span><div>SafeBoda, Head of Product</div></li><li><span>2021–2023</span><div>Microsoft, Senior Product Manager</div></li><li><span>2014–2021</span><div>Eclectics, Head of Microsoft Products and Data Analytics</div></li><li><span>2010–2014</span><div>Fintech International, Senior Systems Consultant</div></li></ul></section>
 
 <section class="qa" id="contact"><h2>How do I ask you something else?</h2>
-<p><a id="mail" href="https://www.linkedin.com/in/richard-silla/" target="_blank" rel="noopener">Send me an email</a>, or find me on <a href="https://www.linkedin.com/in/richard-silla/">LinkedIn</a>. I’m in Nairobi, three hours ahead of UTC.</p></section>
-<a id="up" href="#top">All the questions</a>
+<p><a class="mail" href="https://www.linkedin.com/in/richard-silla/" target="_blank" rel="noopener">Send me an email</a>, or find me on <a href="https://www.linkedin.com/in/richard-silla/">LinkedIn</a>. I’m in Nairobi, three hours ahead of UTC.</p></section>
 </main></div>
+<nav class="talk bar" aria-label="Questions and contact"><a href="#ask">Questions</a><a class="mail" href="https://www.linkedin.com/in/richard-silla/" target="_blank" rel="noopener">Email me</a><a href="https://www.linkedin.com/in/richard-silla/">LinkedIn</a></nav>
 <script>{
-const $=i=>document.getElementById(i),A=$('ans'),up=$('up'),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const $=i=>document.getElementById(i),A=$('ans'),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const O={pm:'limits failed worked again build business users scale clients lately learning cv contact',fde:'clients limits build failed worked again users business scale lately learning cv contact',head:'business limits worked users scale failed again clients build lately learning cv contact'};
-function order(k){const ids=O[k].split(' ');ids.forEach(i=>A.insertBefore($(i),up));
+function order(k){const ids=O[k].split(' ');ids.forEach(i=>A.append($(i)));
  $('qs').innerHTML=ids.map(i=>`<li><a href="#${i}">${esc($(i).querySelector('h2').textContent)}</a></li>`).join('');spy()}
 function spy(){let cur=null;for(const s of A.querySelectorAll('.qa'))if(s.getBoundingClientRect().top<innerHeight*.45)cur=s.id;
  for(const a of $('qs').querySelectorAll('a'))a.hash==='#'+cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')}
-$('role').onchange=e=>{order(e.target.value);if(matchMedia('(min-width:760px)').matches)scrollTo(0,0)};
-addEventListener('scroll',spy,{passive:true});order($('role').value in O?$('role').value:'pm');
+// Each role has its own address, so a link can open the page in that role's order.
+const R={pm:'ai-product-manager',fde:'forward-deployed',head:'head-of-product'},role=()=>Object.keys(R).find(k=>'#'+R[k]===location.hash);
+$('role').onchange=e=>{const k=e.target.value;order(k);try{history.replaceState(null,'','#'+R[k])}catch{}if(matchMedia('(min-width:760px)').matches)scrollTo(0,0)};
+addEventListener('hashchange',()=>{const k=role();if(k){$('role').value=k;order(k);scrollTo(0,0)}});
+addEventListener('scroll',spy,{passive:true});{const k=role();if(k)$('role').value=k;order($('role').value in O?$('role').value:'pm')}
+// On phones the list starts with three questions.
+$('ask').classList.add('few');$('more').hidden=false;
+$('more').onclick=()=>{const few=$('ask').classList.toggle('few'),b=$('more');b.setAttribute('aria-expanded',String(!few));b.textContent=few?'Show all the questions':'Show only three questions';if(!few)$('qs').querySelector('li:nth-child(4) a').focus({preventScroll:true})};
+const mail='mailto:'+['silla','upeolabs.com'].join('@')+'?subject=A%20question%20for%20Silla';document.querySelectorAll('.mail').forEach(a=>a.href=mail);
 const Q=['How often does it come up?','How bad is a wrong answer?','Can we check the bot got it right?'],N={b:'bot',p:'person'};
 const M=[
 ['Where is my order? The app said Tuesday.','b',['All day long','Annoying, rarely costly','Yes, against the order'],'Common, low risk and easy to check. This is where I’d start.'],
@@ -172,7 +206,7 @@ const M=[
 let i=0,a=[];const back=()=>i?'<button class="plain" data-g="back" type="button">Back</button>':'';
 function game(focus){const m=M[i],mine=a[i],g=$('game');
  if(!m){const d=M.map((x,n)=>[x,a[n]]).filter(([x,k])=>x[1]!==k),n=M.length-d.length;
-  g.innerHTML=`<p class="say">We agreed on ${n} of ${M.length}.</p>`+(d.length?`<ul>${d.map(([x])=>`<li><span>“${x[0]}”</span><b>I’d send it to a ${N[x[1]]}</b></li>`).join('')}</ul>`:'')+'<div class="foot"><button class="go" data-g="next" type="button">Start again</button></div>'}
+  g.innerHTML=`<p class="say">We agreed on ${n} of ${M.length}.</p>`+(d.length?`<ul>${d.map(([x])=>`<li><span>“${x[0]}”</span><b>I’d send it to a ${N[x[1]]}</b></li>`).join('')}</ul>`:'')+`<div class="foot"><button class="go" data-g="next" type="button">Start again</button><a href="#worked">How it went at Jumia</a><a href="${mail}" target="_blank" rel="noopener">Email me</a></div>`}
  else if(!mine)g.innerHTML=`<p>Message ${i+1} of ${M.length}</p><p class="say">“${m[0]}”</p><div class="foot two"><button class="pick" data-g="b" type="button">Bot<small>or press B</small></button><button class="pick" data-g="p" type="button">Person<small>or press P</small></button></div>${back()}`;
  else g.innerHTML=`<p>“${m[0]}”</p><p class="got">I’d send this to a ${N[m[1]]}${m[1]===mine?' too.':'. You chose a '+N[mine]+'.'}</p><ul>${Q.map((q,n)=>`<li><span>${q}</span><b>${m[2][n]}</b></li>`).join('')}</ul><p style="margin-bottom:18px">${m[3]}</p><div class="foot"><button class="go" data-g="next" type="button">${i<M.length-1?'Next message':'See how we compare'}</button>${back()}</div>`;
  if(focus){const e=g.querySelector('button');if(e)e.focus({preventScroll:true})}}
@@ -184,7 +218,6 @@ const MO='January February March April May June July August September October No
 fetch('log.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const L=t.split('\n').map(x=>x.split('|').map(y=>y.trim())).filter(x=>/^\d{4}-(0[1-9]|1[0-2])(-\d\d)?$/.test(x[0])&&x[1]);if(!L.length)throw 0;L.sort((a,b)=>key(a[0])<key(b[0])?1:key(a[0])>key(b[0])?-1:0);
  $('late').innerHTML=L.slice(0,5).map(([d,t,u])=>`<li><b>${day(d)}</b>${esc(t)} ${/^https:\/\//.test(u||'')?`<a href="${esc(u)}">See it</a>`:''}</li>`).join('')}).catch(()=>{$('late').innerHTML='<li>The list didn’t load. Try again in a moment.</li>'});
 }</script>
-<script>document.getElementById('mail').href='mailto:'+['silla','upeolabs.com'].join('@')+'?subject=A%20question%20for%20Silla'</script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments)}</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
